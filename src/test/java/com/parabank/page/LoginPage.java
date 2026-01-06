@@ -7,17 +7,19 @@ public class LoginPage {
     private Page login;
     private Locator username;
     private Locator password;
+    private Locator loginbutton;
 
-    public void login(Page login){
+    public LoginPage(Page login){
         this.login=login;
-        this.username=username;
-        this.password=password;
+        this.username=login.locator("//input[@name='username']");
+        this.password=login.locator("//input[@name='password']");
+        this.loginbutton=login.locator("//input[@class='button']");
     }
     public void login(String username,String password){
         this.username.fill(username);
         this.password.fill(password);
     }
     public void loginbutton(){
-        this.login.click(String.valueOf(login));
+        this.loginbutton.click();
     }
 }

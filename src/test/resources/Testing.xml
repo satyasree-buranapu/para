@@ -1,9 +1,13 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Parabank">
     <parameter name="registerURL" value="https://parabank.parasoft.com/parabank/register.htm"></parameter>
+    <parameter name="loginURL" value="https://parabank.parasoft.com/parabank/index.htm"></parameter>
+    <parameter name="AboutUsURL" value="https://parabank.parasoft.com/parabank/about.htm"></parameter>
     <test name="Filling form">
         <classes>
             <class name="com.parabank.RegisterTest"></class>
+            <class name="com.parabank.LoginTest"></class>
+            <class name="com.parabank.AboutUsTest"></class>
         </classes>
     </test>
 </suite>

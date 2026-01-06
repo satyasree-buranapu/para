@@ -3,7 +3,7 @@ package com.parabank.page;
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 
-public class Register {
+public class RegisterPage {
     private final Page register;
     private final Locator firstname;
     private final Locator lastname;
@@ -18,7 +18,7 @@ public class Register {
     private final Locator confirmPassword;
     private final Locator registerbutton;
 
-    public Register(Page register) {
+    public RegisterPage(Page register) {
         this.register = register;
         this.firstname=register.locator("//input[@id='customer.firstName']");
         this.lastname=register.locator("//input[@id='customer.lastName']");
